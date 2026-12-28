@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
+  --font-sans: Inter, system-ui, sans-serif;
   --color-primary: #4F46E5;
-    --color-ink: #172033;
-      --color-page: #F8FAFC;
-      }
+  --color-ink: #172033;
+  --color-page: #F8FAFC;
+  --color-line: #E2E8F0;
+}

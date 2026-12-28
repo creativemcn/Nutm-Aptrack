@@ -1,10 +1,23 @@
+import Header from './components/Header'
+import Hero from './components/Hero'
+import Features from './components/Features'
+import CallToAction from './components/CallToAction'
+import Footer from './components/Footer'
+import Faq from './components/Faq'
+import Vacancies from './components/Vacancies'
+import ProcessSteps from './components/ProcessSteps'
+
 export default function App() {
-    return (
-        <main className="min-h-screen bg-page p-8 text-ink">
-              <h1 className="text-3xl font-bold">APTrack</h1>
-                    <button className="mt-4 rounded-lg bg-primary px-6 py-3 text-white">
-                            Create Account
-                                  </button>
-                                      </main>
-                                        )
-                                        }
+  return (
+    <main className="min-h-screen bg-page text-ink">
+      <Header />
+      <Hero />
+      <Features />
+      <ProcessSteps />
+      <Vacancies />
+      <Faq />
+      <CallToAction />
+      <Footer />
+    </main>
+  )
+}
