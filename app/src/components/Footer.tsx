@@ -1,6 +1,6 @@
 const columns = [
   { title: 'Quick Links', links: [['Home', '#home'], ['How It Works', '#how'], ['Vacancies', '#vacancies'], ['FAQs', '#faqs']] },
-  { title: 'Account', links: [['Create Account', '#'], ['Sign In', '#']] },
+  { title: 'Account', links: [['Create Account', '/create-account'], ['Sign In', '#']] },
   { title: 'Legal', links: [['Terms and Conditions', '#'], ['Official Page', '#'], ['Support', '#'], ['Privacy Policy', '#']] },
 ]
 

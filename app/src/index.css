@@ -8,3 +8,27 @@
   --color-page: #F8FAFC;
   --color-line: #E2E8F0;
 }
+
+/* Interaction states */
+button, summary, select { cursor: pointer; }
+
+/* Primary */
+.bg-primary:is(a, button):hover { background-color: #4338CA; }
+.bg-primary:is(a, button):active { background-color: #4338CA; box-shadow: inset 0 2px 4px rgb(0 0 0 / .25); }
+
+/* Secondary and tertiary */
+:is(a, button).border:hover, a.text-primary:hover { background-color: #F1F5F9; }
+:is(a, button).border:active, a.text-primary:active { background-color: #E2E8F0; box-shadow: inset 0 2px 4px rgb(0 0 0 / .15); }
+
+/* Focus ring */
+:is(a, button, summary):focus-visible { outline: 2px solid #4F46E5; outline-offset: 2px; }
+
+/* Disabled */
+button:disabled { opacity: .5; pointer-events: none; }
+
+/* Inputs */
+input, select, textarea { border: 1px solid #7C8BA1; }
+input:hover, select:hover, textarea:hover { border-color: #64748B; }
+input:focus, select:focus, textarea:focus { border-color: #4F46E5; box-shadow: 0 0 0 1px #4F46E5; outline: none; }
+[aria-invalid="true"] { border-color: #DC2626; }
+input:disabled, select:disabled, textarea:disabled { border-color: #E2E8F0; background: #F8FAFC; }

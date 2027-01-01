@@ -26,7 +26,7 @@ export default function Header() {
       </nav>
       <div className={`${open ? 'flex' : 'hidden'} order-last w-full justify-center gap-8 lg:order-none lg:flex lg:w-auto`}>
         <button className={`${button} w-[120px] border border-line bg-white`}>Sign In</button>
-        <button className={`${button} bg-primary text-white`}>Create Account</button>
+        <a href="/create-account" className={`${button} bg-primary text-white`}>Create Account</a>
       </div>
     </header>
   )

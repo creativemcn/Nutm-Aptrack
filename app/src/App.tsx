@@ -1,23 +1,16 @@
-import Header from './components/Header'
-import Hero from './components/Hero'
-import Features from './components/Features'
-import CallToAction from './components/CallToAction'
-import Footer from './components/Footer'
-import Faq from './components/Faq'
-import Vacancies from './components/Vacancies'
-import ProcessSteps from './components/ProcessSteps'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Landing from './pages/Landing'
+import CreatePrompt from './pages/CreatePrompt'
+import Activate from './pages/Activate'
 
 export default function App() {
   return (
-    <main className="min-h-screen bg-page text-ink">
-      <Header />
-      <Hero />
-      <Features />
-      <ProcessSteps />
-      <Vacancies />
-      <Faq />
-      <CallToAction />
-      <Footer />
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="/create-account" element={<CreatePrompt />} />
+        <Route path="/activate" element={<Activate />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
